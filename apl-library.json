@@ -1,20 +1,20 @@
 {
-  "name": "apiverve_iplookup",
-  "package": "apiverve-iplookup",
-  "version": "1.0.0",
-  "title": "مكتبة apiverve_iplookup — مكتبة apiverve_iplookup للغة APL للغة APL",
-  "description": "مكتبة apiverve_iplookup للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_iplookup.",
-  "entry": "apiverve_iplookup_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apiverve-iplookup"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apiverve_iplookup"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_iplookup"
+ "name": "apiverve_iplookup",
+ "package": "apiverve-iplookup",
+ "version": "1.0.0",
+ "title": "مكتبة apiverve_iplookup للغة APL",
+ "description": "مكتبة apiverve_iplookup للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_iplookup.",
+ "entry": "apiverve_iplookup_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apiverve-iplookup"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apiverve_iplookup"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_iplookup"
 }

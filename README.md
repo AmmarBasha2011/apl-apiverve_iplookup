@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة apiverve_iplookup للغة APL
 
 مكتبة apiverve_iplookup للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apiverve_iplookup`.
